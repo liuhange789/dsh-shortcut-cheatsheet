@@ -1,0 +1,50 @@
+{
+  "name": "dsh-shortcut-sheet",
+  "version": "0.1.0",
+  "description": "Shortcut cheatsheet panel inside the chat: 37 shortcuts in 5 categories with Windows/Linux and macOS keys, English/Chinese search and category filters. No config, no API key.",
+  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "shortcuts", "keyboard", "cheatsheet", "hotkeys", "快捷键", "速查"],
+  "author": "liuhange",
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "README.zh.md",
+    "LICENSE",
+    "listing.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "node scripts/build.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/build.mjs && node --test test/*.test.js"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5 <0.3.0",
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liuhange789/dsh-shortcut-cheatsheet.git"
+  },
+  "homepage": "https://github.com/liuhange789/dsh-shortcut-cheatsheet#readme",
+  "bugs": {
+    "url": "https://github.com/liuhange789/dsh-shortcut-cheatsheet/issues"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}

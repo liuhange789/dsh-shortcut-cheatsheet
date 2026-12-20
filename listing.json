@@ -1,0 +1,19 @@
+{
+  "name": "dsh-shortcut-sheet",
+  "displayName": { "en": "Shortcut Cheatsheet", "zh": "快捷键速查面板" },
+  "tagline": {
+    "en": "Every shortcut in one table — Windows and macOS keys, searched in English or Chinese.",
+    "zh": "一张表查全部快捷键：Win/Mac 双键位，中英文一搜即得"
+  },
+  "description": {
+    "en": "Shortcut cheatsheet inside the chat: 37 shortcuts across 5 categories (general, chat & messages, editing, navigation, panels & plugins) with both Windows/Linux and macOS key layouts, English/Chinese function search, search by key combination, category filter and a remembered platform preference. Pure data + functions, zero dependencies. No config, no API key.",
+    "zh": "对话内快捷键速查面板：5 个分类（通用、对话与消息、编辑、导航、面板与插件）共 37 个快捷键，同时给出 Windows/Linux 与 macOS 键位；支持中英文功能搜索、按键位搜索、分类筛选，并记住上次选择的平台。纯数据 + 纯函数，零依赖。零配置、零密钥。"
+  },
+  "tags": ["dsh", "shortcuts", "keyboard", "cheatsheet", "ui", "usage"],
+  "tools": ["shortcuts_search", "shortcuts_categories"],
+  "commands": ["keys"],
+  "install": "dsh plugin --profile web add dsh-shortcut-sheet",
+  "compat": { "dsh": ">=0.2.2-rc.5 <0.3.0", "node": ">=20", "l5": true },
+  "license": "MIT",
+  "price": 0
+}
