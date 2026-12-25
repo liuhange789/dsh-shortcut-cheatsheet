@@ -1,15 +1,26 @@
 {
   "name": "dsh-shortcut-sheet",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Shortcut cheatsheet panel inside the chat: 37 shortcuts in 5 categories with Windows/Linux and macOS keys, English/Chinese search and category filters. No config, no API key.",
-  "keywords": ["dsh", "dsh-plugin", "deepseek-harness", "shortcuts", "keyboard", "cheatsheet", "hotkeys", "快捷键", "速查"],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "shortcuts",
+    "keyboard",
+    "cheatsheet",
+    "hotkeys",
+    "快捷键",
+    "速查"
+  ],
   "author": "liuhange",
   "license": "MIT",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
     ".": "./lib/index.js",
-    "./package.json": "./package.json"
+    "./package.json": "./package.json",
+    "./client": "./lib/client.js"
   },
   "files": [
     "lib",
@@ -23,6 +34,12 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ]
     }
   },
   "scripts": {
@@ -45,6 +62,6 @@
   },
   "publishConfig": {
     "access": "public",
-    "provenance": true
+    "provenance": false
   }
 }
